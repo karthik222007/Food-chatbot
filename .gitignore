@@ -1,0 +1,62 @@
+# ──────────────────────────────────────────────────────────────────
+# FoodieAI – .gitignore
+# ──────────────────────────────────────────────────────────────────
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+env/
+.venv/
+.env
+*.egg
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Node
+node_modules/
+.npm/
+dist/
+.next/
+
+# Frontend env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Backend env
+backend/.env
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# Render / Vercel
+.vercel/
